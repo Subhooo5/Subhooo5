@@ -31,7 +31,7 @@
 
 <div align="center">
 
-[![CommitPulse Contribution Graph for Subhooo5](https://streakforge-one.vercel.app/api/streak?user=Subhooo5&theme=cyberpunk)](https://streakforge-one.vercel.app/dashboard/Subhooo5)
+[![CommitPulse Contribution Graph for Subhooo5](https://streakforge-one.vercel.app/api/streak?user=Subhooo5&theme=cyberpunk_neon)](https://streakforge-one.vercel.app/dashboard/Subhooo5)
 
 </div>
 
