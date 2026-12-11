@@ -72,7 +72,7 @@
 
 | Platform | Problems Solved |
 |---|---|
-| [LeetCode](https://leetcode.com/u/s1mpL33/) | Max: 1908 |
+| [LeetCode](https://leetcode.com/u/s1mpL33/) | Max: 1952 |
 | [Codeforces](https://codeforces.com/profile/SiMpL3) | Max: 1454 |
 | [GSSoC '26](https://gssoc.girlscript.org/profile/79f4cc00-1748-46a1-8e77-1f051b44958b) | Contributor |
 
